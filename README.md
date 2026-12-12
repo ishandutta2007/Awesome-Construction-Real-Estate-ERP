@@ -22,26 +22,15 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Sage 300 Construction and Real Estate](https://www.sage.com/)**  
-  **The established standard for construction accounting and real estate management.** Covers job costing, billing, payroll, and property management. Positioned for mid-sized contractors and developers wanting a proven, integrated financial foundation.
-
-- **[Viewpoint Vista](https://www.viewpoint.com/)**  
-  **Enterprise construction ERP with real estate capabilities.** Handles project financials, job costing, and property management. Positioned for large contractors and developers needing unified construction and real estate operations.
-
-- **[CMiC](https://www.cmicglobal.com/)**  
-  **Construction ERP with integrated financials and project management.** Designed for general contractors and construction firms. Positioned for organizations wanting a single platform for construction operations.
-
-- **[Procore](https://www.procore.com/)**  
-  **Construction management platform with financial integrations.** Procore connects to ERP and accounting systems for job costing and project financials. Best for contractors already standardized on Procore for project management.
-
-- **[Yardi Voyager](https://www.yardi.com/)**  
-  **Enterprise real estate management platform.** Covers property management, asset management, and investment accounting. Positioned for large property owners and managers.
-
-- **[AppFolio](https://www.appfolio.com/)**  
-  **Property management software for residential and commercial portfolios.** Covers leasing, accounting, and maintenance. Positioned for property managers wanting a cloud-native platform.
-
-- **[MRI Software](https://www.mrisoftware.com/)**  
-  **Real estate and investment management ERP.** Covers property management, lease accounting, and financial reporting. Positioned for commercial property owners and investors.
+| Platform | Description | Pricing | Free Tier Limits | Company Size (Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Viewpoint Vista](https://www.viewpoint.com/)** | **Enterprise construction ERP with real estate capabilities.** Handles project financials, job costing, and property management. Positioned for large contractors and developers needing unified construction and real estate operations. | Starts at ~$10,000+/year (custom quote; varies by users & modules) | No free tier or self-service free trial; custom-scoped demos only | $3.59B (Trimble, FY2025) |
+| **[Sage 300 Construction and Real Estate](https://www.sage.com/)** | **The established standard for construction accounting and real estate management.** Covers job costing, billing, payroll, and property management. Positioned for mid-sized contractors and developers wanting a proven, integrated financial foundation. | Starts at ~$200–$1,500+/month ($10,000–$50,000+/year TCO with implementation) | No free tier or self-service free trial; custom product demos only | £2.78B (~$3.5B) (Sage Group, FY2026) |
+| **[Yardi Voyager](https://www.yardi.com/)** | **Enterprise real estate management platform.** Covers property management, asset management, and investment accounting. Positioned for large property owners and managers. | Starts at ~$1,200+/month ($30,000–$150,000+/year; custom quote) | No free tier or self-service free trial; live customized demos only | ~$1.6B–$3.0B est. (Yardi Systems, private) |
+| **[Procore](https://www.procore.com/)** | **Construction management platform with financial integrations.** Procore connects to ERP and accounting systems for job costing and project financials. Best for contractors already standardized on Procore for project management. | Starts at ~$10,000–$30,000+/year (based on Annual Construction Volume; unlimited users) | No free tier or self-service free trial; scheduled product demos only | $1.32B (FY2025) |
+| **[MRI Software](https://www.mrisoftware.com/)** | **Real estate and investment management ERP.** Covers property management, lease accounting, and financial reporting. Positioned for commercial property owners and investors. | Core suites start at ~$500–$2,500+/month (custom quote); MRI OnLocation starts at $55–$60/location/month | No free tier or trial for core suites; 14-day free trial (full features, no card) for MRI OnLocation | ~$1.0B est. (up to $10B target valuation) |
+| **[AppFolio](https://www.appfolio.com/)** | **Property management software for residential and commercial portfolios.** Covers leasing, accounting, and maintenance. Positioned for property managers wanting a cloud-native platform. | Core: $1.49/unit/month (50-unit & ~$250/month minimum); Plus: $3.20/unit/month | No free tier or self-service free trial; free interactive demo only | $951M (FY2025) |
+| **[CMiC](https://www.cmicglobal.com/)** | **Construction ERP with integrated financials and project management.** Designed for general contractors and construction firms. Positioned for organizations wanting a single platform for construction operations. | Custom enterprise quote only (varies by modules, deployment & user scale) | No free tier or self-service free trial; customized product demos only | ~$75M–$140M est. (private) |
 
 ## Open-Source GitHub Projects
 
