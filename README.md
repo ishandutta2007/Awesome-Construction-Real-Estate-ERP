@@ -51,7 +51,7 @@ The global **Construction ERP market** is estimated at **$4.3B–$4.7B in 2026**
 
 ## 🛠️ Open-Source GitHub Projects
 
-Self-hosted, open-source alternatives for construction ERP, BOQ estimation, and property management—ideal for teams avoiding compounding per-seat SaaS fees. Sorted by GitHub stars (descending).
+Self-hosted, open-source alternatives for construction ERP, BOQ estimation, and property management—ideal for teams avoiding compounding per-seat SaaS fees. Sorted by GitHub_Stars (descending).
 
 - **[OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP)** [![GitHub Repo stars](https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionERP?style=social&color=white)](https://github.com/datadrivenconstruction/OpenConstructionERP/stargazers)  
   **The most complete open-source construction and property development ERP.** **AGPL-3.0 licensed—free forever, no per-seat fees, no vendor lock-in.** Self-hosted with embedded PostgreSQL and desktop app support. Covers **Property Development lifecycle** (Lead → Reservation → SPA → Handover → Warranty), **BOQ editor** with 155+ validation rules, **CAD/BIM takeoff** (RVT, IFC, DWG, DGN), and **AI estimation** across 7 LLM providers.
